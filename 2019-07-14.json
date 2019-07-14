@@ -1,0 +1,25 @@
+[ {
+  "name" : "Przemek",
+  "surname" : "Skrajny",
+  "product" : "telefon",
+  "price" : 669.99,
+  "date" : [ 2018, 1, 15 ]
+}, {
+  "name" : "Patrycja",
+  "surname" : "Łomińska",
+  "product" : "telewizor",
+  "price" : 1999.99,
+  "date" : [ 2018, 1, 11 ]
+}, {
+  "name" : "Klaudia",
+  "surname" : "Skrajna",
+  "product" : "łóżko",
+  "price" : 15.2,
+  "date" : [ 2018, 1, 10 ]
+}, {
+  "name" : "Klaudia",
+  "surname" : "Skrajna",
+  "product" : "latarka",
+  "price" : 15.2,
+  "date" : [ 2018, 1, 13 ]
+} ]
